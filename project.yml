@@ -18,7 +18,8 @@ targets:
     info:
       path: GameTranslatorSpike/Info.plist
       properties:
-        CFBundleDisplayName: "اختبار الترجمة"
+        CFBundleDisplayName: "GameTranslator"
+        CFBundleName: "GameTranslator"
         UILaunchScreen: {}
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
